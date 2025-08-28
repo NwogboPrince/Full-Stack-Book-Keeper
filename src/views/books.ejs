@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Tracker</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <%- include('partials/header') %>
+    <div class="container">
+        <h1>Your Books</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Cover</th>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Genre</th>
+                    <th>Rating</th>
+                    <th>Date Read</th>
+                    <th>Review</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% books.forEach(book => { %>
+                    <tr>
+                        <td><img src="https://covers.openlibrary.org/b/id/<%= book.coverId %>-M.jpg" alt="<%= book.title %> Cover"></td>
+                        <td><%= book.title %></td>
+                        <td><%= book.author %></td>
+                        <td><%= book.genre %></td>
+                        <td><%= book.rating %></td>
+                        <td><%= book.dateRead.toDateString() %></td>
+                        <td><%= book.review %></td>
+                        <td>
+                            <a href="/books/edit/<%= book.id %>">Edit</a>
+                            <form action="/books/delete/<%= book.id %>" method="POST" style="display:inline;">
+                                <button type="submit">Delete</button>
+                            </form>
+                        </td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+        <a href="/books/add" class="btn">Add New Book</a>
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>

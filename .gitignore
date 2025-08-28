@@ -1,0 +1,48 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Build and coverage
+dist/
+coverage/
+.nyc_output/
+build/
+
+# Dependency directories
+jspm_packages/
+bower_components/
+
+# Optional caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# PostgreSQL local data (if any)
+*.sql
+*.dump
+
+# Misc
+*.tgz
+*.pid
+*.seed
+*.pid.lock

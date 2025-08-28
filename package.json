@@ -1,0 +1,32 @@
+{
+  "name": "book-tracker-app",
+  "version": "1.0.0",
+  "description": "A web application to track non-fiction, love, and romance books read by users, including ratings and reviews.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "dotenv": "^10.0.0",
+    "ejs": "^3.1.6",
+    "express": "^4.17.1",
+    "express-session": "^1.18.2",
+    "ipaddr.js": "^2.2.0",
+    "pg": "^8.7.1",
+    "postgres-interval": "^4.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "keywords": [
+    "books",
+    "tracker",
+    "reviews",
+    "express",
+    "postgresql"
+  ],
+  "author": "Your Name",
+  "license": "ISC"
+}
